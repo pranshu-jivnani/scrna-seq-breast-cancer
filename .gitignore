@@ -1,0 +1,11 @@
+# Raw data - too large for GitHub
+pbmc3k.tar.gz
+filtered_gene_bc_matrices/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large Seurat object
+outputs/pbmc_final.rds
